@@ -1,4 +1,4 @@
-### 1) Create your class for implementing [UdonLogger](https://github.com/Varneon/VUdon-Logger/blob/main/Packages/com.varneon.vudon.logger/Runtime/Udon%20Programs/UdonConsole.cs)
+### 1) Create your class for implementing [UdonLogger](https://github.com/Varneon/VUdon-Logger/blob/main/Packages/com.varneon.vudon.logger/Runtime/Udon%20Programs/Abstract/UdonLogger.cs)
 
 ```csharp
 namespace Examples
