@@ -1,3 +1,6 @@
+> ## :warning: Abstract UdonLogger implementation is intended for advanced users who want to have full control over the logging workflow!
+> For basic logging, see the [UdonConsole wiki page](https://github.com/Varneon/VUdon-Logger/wiki/How-To-Use-UdonConsole)
+
 ### 1) Create your class for implementing [UdonLogger](https://github.com/Varneon/VUdon-Logger/blob/main/Packages/com.varneon.vudon.logger/Runtime/Udon%20Programs/Abstract/UdonLogger.cs)
 
 ```csharp
